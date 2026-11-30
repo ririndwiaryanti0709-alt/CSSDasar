@@ -1,0 +1,96 @@
+<!-- selector css-->
+<!-- yang bisa gi gunakan dalam selector :
+ - elemen html
+ - id
+ - class
+ - complex selector
+
+#id :
+- sebuah elemen html hanya boleh memiliki 1 id
+- setiap halaman hanya boleh memiliki 1 elemen dengan id tersebut artinya idnya tidak boleh sama
+- dapat digunakan sebagai penanda halaman untuk link
+- digunakan juga untuk java script
+- sebaiknya tidak digunakan untuk css (lebih baik gunakan class)
+
+.class :
+
+
+ -->
+
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selector</title>
+    <style>
+        /* selector html */
+        body {
+            font-family: arial;
+        }
+
+        /* menggabung selector h1 & h2 */
+        h1, h2 {
+            color: green;
+        }
+
+        /* mengubah warna link pada list */
+        ul li a {
+            color: orange;
+        }
+
+        ol li a {
+            color: red;
+        }
+
+        /* selector menggunakan id maka menggunakan tanda pagar (#) */
+        #p1 {
+            color: pink;
+        }
+
+        /* selector menggunakan class maka menggunakan titik(.) */
+        .p2 {
+            color: red;
+        }
+
+        .cetak-tebal {
+            font-weight: bold;
+        }
+
+        p.cetak-tebal {
+            font-size: 30px;
+        }
+
+    </style>
+  </head>
+  <body>
+        <h1>Hello world</h1>
+        <ul>
+            <li><a href="#">link 1</a></li>
+            <li><a href="#">link 2</a></li>
+            <li><a href="#">link 3</a></li>
+            <li><a href="#">link 4</a></li>
+            <li><a href="#">link 5</a></li>
+        </ul>
+
+        <ol>
+            <li><a href="#">link 6</a></li>
+            <li><a href="#">link 7</a></li>
+            <li><a href="#">link 8</a></li>
+            <li><a href="#">link 9</a></li>
+            <li><a href="#">link 10</a></li>
+        </ol>
+        
+        <a href="#">RirinDwiAryanti.Com</a>
+
+        <h2>Judul Artikel</h2>
+
+        <p id="p1">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+            Labore similique delectus nesciunt, odit dolores minus aperiam voluptatibus suscipit harum ipsa deleniti. 
+            Eos iusto minus laborum vero nemo est vitae ex.</p>
+
+        <p class="p2 cetak-tebal">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+            Labore similique delectus nesciunt, odit dolores minus aperiam voluptatibus suscipit harum ipsa deleniti. 
+            Eos iusto minus laborum vero nemo est vitae ex.</p>
+  </body>
+  </html>
