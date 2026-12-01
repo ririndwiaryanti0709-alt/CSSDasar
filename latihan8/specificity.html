@@ -1,0 +1,94 @@
+<!-- Specificity -->
+<!-- 
+setiap deklarasi ccs (selector) memiliki berat yang berbeda. 
+berat tersebut menentukan seberapa spesifik sebuah elemen dapat dipilih oleh selector.
+
+tingkat specificity :
+ 1. Inline styles (1000)
+ 2. ID selectors (100)
+ 3. Class selectors, attributes, and pseudo-classes (10)
+ 4. Element selectors and pseudo-elements (1)
+
+
+cara menghitung specificity :
+1. hitung jumlah elemen
+2. hitung jumlah class
+3. hitung jumlah id
+4. hitung jumlah inline
+
+contoh ( bacanya dari kanan ke kiri) :
+ul#sarapan li = 
+1. elemen = 2 (ul & li)
+2. class = 0
+3. id = 1 (#sarapan)
+4. inline = 0
+hasil specificity = 0102
+
+ul#sarapan li.favorite =
+1. elemen = 2 (ul & li)
+2. class = 1 (.favorite)
+3. id = 1 (sarapan)
+4. inline = 0
+hasil specificity = 0112
+
+maka tulisan nasi goreng akan berwarna merah karna spesifikasinya lebih tinggi
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>specificity</title>
+    <style>
+
+        /* yang akan tampil yaitu warna hijau
+        karna yang dibaca yaitu yg terakhir */
+        p {
+            color: red;
+        }
+
+        p {
+            color:green;
+        }
+
+        /* yang dibaca adalah #p1 karna spesifikasinya lebih tinggi */
+
+        #p1 {
+            color: red;
+        }
+
+        p {
+            color:green;
+        }
+
+  
+        /* yang dibaca adalah ul#sarapan li karna spesifikasinya lebih tinggi maka warnanya hijau */
+        ul#sarapan li {
+            color:green;
+        }
+        /* kalau hanya menggunakan class maka tidak akan terbaca */
+        .favorite {
+            color:red;
+        }
+        /* maka harus membuat elemen yang kita inginkan agar menjadi lebih spesifik 
+        dengan cara menambahkan beban pada elemen tersebut agar semakin berat */
+
+        ul#sarapan li.favorite {
+        color : red;
+        }
+
+
+    </style>
+</head>
+<body>
+    <p id="p1">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repudiandae laborum necessitatibus soluta unde voluptatibus aliquid quibusdam reprehenderit accusamus? Consectetur adipisci quos quod aspernatur quasi eos harum molestias dolorum aliquid eius.</p>
+
+    <ul id="sarapan">makanan favorit saya :
+        <li class="favorite">nasi goreng</li>
+        <li>pisang goreng</li>
+        <li>mie ayam</li>
+        <li>bakso</li>
+    </ul>
+</body>
+</html>
